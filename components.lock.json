@@ -2,7 +2,7 @@
   "components": {
     "frontend": {
       "repository": "DodamDodam-Capstone/frontend",
-      "sha": "51e7085187f1746832f9a8ed40a30156679984fa"
+      "sha": "11676feba2260dac2355ff8faa533af36b15d9e8"
     },
     "backend": {
       "repository": "DodamDodam-Capstone/backend",
